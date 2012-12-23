@@ -1,6 +1,4 @@
-## Work In Progress ##
-
-***
+**Work In Progress**
 
 ### Basic Optimizations
 * Removal of trailing semicolon `;`
@@ -16,7 +14,7 @@
   .class{color:green}
   ```
 
-* Removal of whitespaces
+* Removal of whitespace/empty lines
   ```css
   body {
   
