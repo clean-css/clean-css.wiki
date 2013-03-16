@@ -1,5 +1,7 @@
 **Work In Progress**
 
+## List of optimizations done by clean-css
+
 ### Basic Optimizations
 * Removing trailing semicolon(s)
   ```css
