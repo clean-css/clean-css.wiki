@@ -1,32 +1,39 @@
 **Work In Progress**
 
 ### Basic Optimizations
-* Removal of trailing semicolon `;`
+* Removing trailing semicolon(s)
   ```css
-  .class {
-      color: green;;
+  .class{top:1px;color:green;;}
+  ```
+  becomes
+  
+  ```css
+  .class{top:1px;color:green}
+  ```
+
+* Removing whitespace around selectors, attributes & values
+  ```css
+  body {
+      padding-top: 0   
   }
   ```
   
   becomes
   
   ```css
-  .class{color:green}
+  body{padding-top:0}
   ```
 
-* Removal of whitespace/empty lines
+* Removing line breaks
   ```css
   body {
-  
-      padding-top: 0;
+      padding-top:0
       
   }
   
-  
   h1,
-  
   h2 {
-      font-weight: 500;
+      font-weight:500
   }
   ```
   
@@ -34,4 +41,18 @@
   
   ```css
   body{padding-top:0}h1,h2{font-weight:500}
+  ```
+
+* Removing parentheses if not needed
+  ```css
+  a { 
+    font:12px 'Helvetica',"Arial";
+    background:url("/some/nice/picture.png");
+  }
+  ```
+  
+  becomes
+  
+  ```css
+  a{font:12px Helvetica,Arial;background:url(/some/nice/picture.png)}
   ```
