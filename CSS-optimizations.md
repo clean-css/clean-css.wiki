@@ -45,7 +45,7 @@
   body{padding-top:0}h1,h2{font-weight:500}
   ```
 
-* Removing parentheses if not needed
+* Removing quotes if not needed
   ```css
   a { 
     font:12px 'Helvetica',"Arial";
@@ -58,3 +58,10 @@
   ```css
   a{font:12px Helvetica,Arial;background:url(/some/nice/picture.png)}
   ```
+
+* Removing comments when using --s0 switch, default is off
+* Removing invalid `@charset` declarations
+* Minification of `font-weight`
+* Minification of `0`
+* Minification of color properties
+* Minification of multi-line strings
