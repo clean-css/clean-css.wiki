@@ -8,7 +8,7 @@
   .class{top:1px;color:green;;}
   ```
   becomes
-  
+
   ```css
   .class{top:1px;color:green}
   ```
@@ -16,12 +16,12 @@
 * Removing whitespace around selectors, attributes & values
   ```css
   body {
-      padding-top: 0   
+      padding-top: 0
   }
   ```
-  
+
   becomes
-  
+
   ```css
   body{padding-top:0}
   ```
@@ -30,31 +30,31 @@
   ```css
   body {
       padding-top:0
-      
+
   }
-  
+
   h1,
   h2 {
       font-weight:500
   }
   ```
-  
+
   becomes
-  
+
   ```css
   body{padding-top:0}h1,h2{font-weight:500}
   ```
 
 * Removing quotes if not needed
   ```css
-  a { 
+  a {
     font:12px 'Helvetica',"Arial";
     background:url("/some/nice/picture.png");
   }
   ```
-  
+
   becomes
-  
+
   ```css
   a{font:12px Helvetica,Arial;background:url(/some/nice/picture.png)}
   ```
@@ -72,20 +72,24 @@
   ```
 
   becomes
-  
+
   ```css
   @charset 'utf-8';a{color:#f10}b{font-weight:bolder}
   ```
 
-  ```csss
+  ```css
   @charset 'utf-8';
-  div :before { display: block }
+  div :before {
+    display: block;
+  }
   @charset 'utf-8';
-  a { color: #f10 }
+  a {
+    color: #f10;
+  }
   ```
 
   becomes
-  
+
   ```css
   @charset 'utf-8'; div :before{display:block}a{color:#f10}
   ```
@@ -104,7 +108,7 @@
   ```
 
   becomes
-  
+
   ```css
   .test[title="my very long title"]{background-image:url(my/very/long/path)}
   ```
