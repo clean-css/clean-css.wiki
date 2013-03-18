@@ -61,6 +61,31 @@
 
 * Removing comments when using --s0 switch, default is off
 * Removing invalid `@charset` declarations
+  ```css
+  a { color: #f10; }
+  @charset 'utf-8';
+  b { font-weight: bolder}
+  ```
+
+  becomes
+  
+  ```css
+  @charset 'utf-8';a{color:#f10}b{font-weight:bolder}
+  ```
+
+  ```csss
+  @charset 'utf-8';
+  div :before { display: block }
+  @charset 'utf-8';
+  a { color: #f10 }
+  ```
+
+  becomes
+  
+  ```css
+  @charset 'utf-8'; div :before{display:block}a{color:#f10}
+  ```
+
 * Minification of `font-weight`
 * Minification of `0`
 * Minification of color properties
