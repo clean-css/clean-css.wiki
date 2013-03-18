@@ -65,3 +65,17 @@
 * Minification of `0`
 * Minification of color properties
 * Minification of multi-line strings
+
+  ```css
+  .test[title="my very long \
+  title"] {
+      background-image: url("my/very/long/\
+  path")
+  }
+  ```
+
+  becomes
+  
+  ```css
+  .test[title="my very long title"]{background-image:url(my/very/long/path)}
+  ```
