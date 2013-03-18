@@ -62,9 +62,13 @@
 * Removing comments when using --s0 switch, default is off
 * Removing invalid `@charset` declarations
   ```css
-  a { color: #f10; }
+  a {
+    color: #f10;
+  }
   @charset 'utf-8';
-  b { font-weight: bolder}
+  b {
+    font-weight: bolder;
+  }
   ```
 
   becomes
