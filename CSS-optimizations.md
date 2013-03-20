@@ -59,8 +59,27 @@
   a{font:12px Helvetica,Arial;background:url(/some/nice/picture.png)}
   ```
 
-* Removing comments when using --s0 switch, default is off
-* Removing extra `@charset` declarations
+* Removing comments
+  ```css
+  /* Some comment */ .class { color:green; }
+  ```
+  becomes
+
+  ```css
+  .class{color:green}
+  ```
+
+* Removing special comments (all with `--s0`, all but first with `--s1`)
+  ```css
+  /*! Some comment */ .class { color:green; }
+  ```
+  becomes
+
+  ```css
+  /*! Some comment */.class{color:green}
+  ```
+
+* Removing extra `@charset` declarations and moving the first one into the beginning of a file
   ```css
   a {
     color: #f10;
@@ -94,8 +113,40 @@
   @charset 'utf-8'; div :before{display:block}a{color:#f10}
   ```
 
+* Minification of units after 0 values
+  ```css
+  .class1 { margin:0px }
+  .class2 { right:0% }
+  ```
+  becomes
+
+  ```css
+  .class1{margin:0}
+  .class2{right:0}
+  ```
+
 * Minification of `font-weight`
-* Minification of `0`
+  ```css
+  .class { font-weight:bold }
+  ```
+  becomes
+
+  ```css
+  .class{font-weight:400}
+  ```
+
+* Minification of multiple zeros
+  ```css
+  .class1 { margin:0px 0px 0px 0px }
+  .class2 { margin:0px 0px 1px 0px }
+  ```
+  becomes
+
+  ```css
+  .class1{margin:0}
+  .class2{margin:0 0 1px}
+  ```
+
 * Minification of color properties
 * Minification of multi-line strings
 
