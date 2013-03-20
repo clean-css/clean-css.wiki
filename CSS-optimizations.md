@@ -57,6 +57,17 @@
   a{color:#fff}
   ```
 
+* Removing universal selector
+  ```css
+  *.class { color: #fff; }
+  ```
+
+  becomes
+
+  ```css
+  .class{color:#fff}
+  ```
+
 * Removing quotes in `font` and `url` (if possible)
   ```css
   a {
@@ -161,8 +172,7 @@
   becomes
 
   ```css
-  .class1{margin:0}
-  .class2{right:0}
+  .class1{margin:0}.class2{right:0}
   ```
 
 * Minification of `font-weight`
@@ -183,8 +193,27 @@
   becomes
 
   ```css
-  .class1{margin:0}
-  .class2{margin:0 0 1px}
+  .class1{margin:0}.class2{margin:0 0 1px}
+  ```
+
+* Minification of fraction zeros
+  ```css
+  .class { margin:0.50em }
+  ```
+  becomes
+
+  ```css
+  .class{margin:.5em}
+  ```
+
+* Minification of `none` into 0 (where possible)
+  ```css
+  .class { border:none }
+  ```
+  becomes
+
+  ```css
+  .class{border:0}
   ```
 
 * Minification of HSL colors
@@ -225,6 +254,16 @@
 
   ```css
   .class{color:red}
+  ```
+
+* Minification of color names into hex colors
+  ```css
+  .class { color:white }
+  ```
+  becomes
+
+  ```css
+  .class{color:#f00}
   ```
 
 * Minification of multi-line strings
