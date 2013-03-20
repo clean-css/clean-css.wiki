@@ -45,7 +45,7 @@
   body{padding-top:0}h1,h2{font-weight:500}
   ```
 
-* Removing quotes if not possible
+* Removing quotes if possible
   ```css
   a {
     font:12px 'Helvetica',"Arial";
