@@ -147,7 +147,46 @@
   .class2{margin:0 0 1px}
   ```
 
-* Minification of color properties
+* Minification of HSL colors
+  ```css
+  .class { color:hsla(120,100%,25%) }
+  ```
+  becomes
+
+  ```css
+  .class{color:#007f00}
+  ```
+
+* Minification of RGB colors
+  ```css
+  .class { color:rgb(0,127,0) }
+  ```
+  becomes
+
+  ```css
+  .class{color:#007f00}
+  ```
+
+* Minification of long hex color into short hex colors
+  ```css
+  .class { color:#000000 }
+  ```
+  becomes
+
+  ```css
+  .class{color:#000}
+  ```
+
+* Minification of hex colors into color names
+  ```css
+  .class { color:#f00 }
+  ```
+  becomes
+
+  ```css
+  .class{color:red}
+  ```
+
 * Minification of multi-line strings
 
   ```css
