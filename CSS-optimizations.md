@@ -45,7 +45,19 @@
   body{padding-top:0}h1,h2{font-weight:500}
   ```
 
-* Removing quotes if possible
+* Removing empty selectors
+  ```css
+  body {}
+  a { color: #fff; }
+  ```
+
+  becomes
+
+  ```css
+  a{color:#fff}
+  ```
+
+* Removing quotes in `font` and `url` (if possible)
   ```css
   a {
     font:12px 'Helvetica',"Arial";
@@ -57,6 +69,34 @@
 
   ```css
   a{font:12px Helvetica,Arial;background:url(/some/nice/picture.png)}
+  ```
+
+* Removing quotes in `keyframe` and `animation` (if possible)
+  ```css
+  @keyframes "stretch" {
+    from { width:100px; }
+    to { width:200px; }
+  }
+  div { animation: "stretch" }
+  ```
+
+  becomes
+
+  ```css
+  @keyframes animation{from{width:100px}to{width:200px}}div{animation:stretch}
+  ```
+
+* Removing quotes in attribute values (if possible)
+  ```css
+  p[data-tooltip="Help"] {
+    color:#fff;
+  }
+  ```
+
+  becomes
+
+  ```css
+  p[data-tooltip=Help]{color:#fff}
   ```
 
 * Removing comments
@@ -201,4 +241,16 @@
 
   ```css
   .test[title="my very long title"]{background-image:url(my/very/long/path)}
+  ```
+
+* Minification of IE filters
+
+  ```css
+  .class { filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=80) } 
+  ```
+
+  becomes
+
+  ```css
+  .class{filter:alpha(Opacity=80)} 
   ```
