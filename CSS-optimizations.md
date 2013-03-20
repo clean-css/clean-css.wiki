@@ -45,7 +45,7 @@
   body{padding-top:0}h1,h2{font-weight:500}
   ```
 
-* Removing quotes if not needed
+* Removing quotes if not possible
   ```css
   a {
     font:12px 'Helvetica',"Arial";
@@ -60,7 +60,7 @@
   ```
 
 * Removing comments when using --s0 switch, default is off
-* Removing invalid `@charset` declarations
+* Removing extra `@charset` declarations
   ```css
   a {
     color: #f10;
