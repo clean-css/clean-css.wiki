@@ -45,7 +45,7 @@
   body{padding-top:0}h1,h2{font-weight:500}
   ```
 
-* Removing empty selectors
+* Removing empty selectors (with `-e` switch)
   ```css
   body {}
   a { color: #fff; }
@@ -109,7 +109,7 @@
   .class{color:green}
   ```
 
-* Removing special comments (all with `--s0`, all but first with `--s1`)
+* Removing special comments (all with `--s0` switch, all but first with `--s1` one)
   ```css
   /*! Some comment */ .class { color:green; }
   ```
