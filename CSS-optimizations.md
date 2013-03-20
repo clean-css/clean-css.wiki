@@ -1,5 +1,3 @@
-**Work In Progress**
-
 ## List of optimizations done by clean-css
 
 ### Basic Optimizations
@@ -120,14 +118,14 @@
   .class{color:green}
   ```
 
-* Removing special comments (all with `--s0` switch, all but first with `--s1` one)
+* Removing special comments (all with `--s0`, all but first with `--s1` switch)
   ```css
   /*! Some comment */ .class { color:green; }
   ```
   becomes
 
   ```css
-  /*! Some comment */.class{color:green}
+  .class{color:green}
   ```
 
 * Removing extra `@charset` declarations and moving the first one into the beginning of a file
@@ -185,15 +183,16 @@
   .class{font-weight:400}
   ```
 
-* Minification of multiple zeros
+* Minification of multiple values
   ```css
-  .class1 { margin:0px 0px 0px 0px }
+  .class1 { margin:10px 0px 10px 0px }
   .class2 { margin:0px 0px 1px 0px }
+  .class3 { margin:2em 2em 2em 2em }
   ```
   becomes
 
   ```css
-  .class1{margin:0}.class2{margin:0 0 1px}
+  .class1{margin:10px 0}.class2{margin:0 0 1px}.class3{margin:2em}
   ```
 
 * Minification of fraction zeros
