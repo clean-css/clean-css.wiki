@@ -205,7 +205,7 @@
   .class{margin:.5em}
   ```
 
-* Minification of `none` into 0 (where possible)
+* Minification of `none` into `0` (where possible)
   ```css
   .class { border:none }
   ```
@@ -219,6 +219,7 @@
   ```css
   .class { color:hsla(120,100%,25%) }
   ```
+
   becomes
 
   ```css
@@ -229,6 +230,7 @@
   ```css
   .class { color:rgb(0,127,0) }
   ```
+
   becomes
 
   ```css
@@ -239,6 +241,7 @@
   ```css
   .class { color:#000000 }
   ```
+
   becomes
 
   ```css
@@ -249,6 +252,7 @@
   ```css
   .class { color:#f00 }
   ```
+
   becomes
 
   ```css
@@ -259,6 +263,7 @@
   ```css
   .class { color:white }
   ```
+
   becomes
 
   ```css
@@ -266,7 +271,6 @@
   ```
 
 * Minification of multi-line strings
-
   ```css
   .test[title="my very long \
   title"] {
@@ -282,7 +286,6 @@
   ```
 
 * Minification of IE filters
-
   ```css
   .class { filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=80) }
   ```
