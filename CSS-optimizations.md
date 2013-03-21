@@ -159,7 +159,7 @@
   becomes
 
   ```css
-  @charset 'utf-8'; div :before{display:block}a{color:#f10}
+  @charset 'utf-8';div :before{display:block}a{color:#f10}
   ```
 
 * Minification of units after 0 values
@@ -284,11 +284,11 @@
 * Minification of IE filters
 
   ```css
-  .class { filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=80) } 
+  .class { filter:progid:DXImageTransform.Microsoft.Alpha(Opacity=80) }
   ```
 
   becomes
 
   ```css
-  .class{filter:alpha(Opacity=80)} 
+  .class{filter:alpha(Opacity=80)}
   ```
