@@ -180,7 +180,7 @@
   becomes
 
   ```css
-  .class{font-weight:400}
+  .class{font-weight:700}
   ```
 
 * Minification of multiple values
