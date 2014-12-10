@@ -267,7 +267,7 @@
   becomes
 
   ```css
-  .class{color:#f00}
+  .class{color:#fff}
   ```
 
 * Minification of multi-line strings
