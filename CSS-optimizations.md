@@ -207,21 +207,12 @@
 
 * Minification of `none` into `0` (where possible)
   ```css
-  .class { border:none }
+  .class { border:none; background:none }
   ```
   becomes
 
   ```css
-  .class{border:0}
-  ```
-
-  ```css
-  .class { background:none }
-  ```
-  becomes
-
-  ```css
-  .class{background:0 0}
+  .class{border:0;background:0 0}
   ```
 
 * Minification of HSL colors
